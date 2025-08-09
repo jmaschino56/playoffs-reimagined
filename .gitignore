@@ -162,6 +162,7 @@ Thumbs.db
 
 # Claude Code specific
 claude_md_mcp_config.md
+.claude/
 
 # MLB API cache files
 *.cache
